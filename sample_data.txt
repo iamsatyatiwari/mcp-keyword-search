@@ -1,0 +1,5 @@
+This is the first line of data for the Ressl assignment.
+The second line clearly contains the target keyword: RESSL.
+Line three is a control line with no keyword.
+We need to check if the tool finds Ressl regardless of case.
+The final line confirms that the search tool works correctly.
